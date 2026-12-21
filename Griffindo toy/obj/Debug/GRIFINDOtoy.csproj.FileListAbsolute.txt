@@ -1,0 +1,198 @@
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.csprojAssemblyReference.cache
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.Form1.resources
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.Form2.resources
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.Form3.resources
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.Form4.resources
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.Form5.resources
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.Properties.Resources.resources
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.csproj.GenerateResource.cache
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.csproj.CoreCompileInputs.cache
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\GRIFINDOtoy.exe.config
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\GRIFINDOtoy.exe
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\GRIFINDOtoy.pdb
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.exe
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.pdb
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.Form6.resources
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.Form7.resources
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.Form8.resources
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\RdlCompile.cache
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\RdlCompile.compiled
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\Microsoft.ReportViewer.Common.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\Microsoft.ReportViewer.Design.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\Microsoft.ReportViewer.WebDesign.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\Microsoft.ReportViewer.WebForms.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\Microsoft.SqlServer.Types.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\EnvDTE.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\Microsoft.VisualStudio.Shell.Interop.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\Microsoft.VisualStudio.Shell.Interop.8.0.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\stdole.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\Microsoft.VisualStudio.OLE.Interop.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.8.0.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\Microsoft.MSXML.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\de\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\es\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\it\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\de\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\es\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\fr\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\it\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ja\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ko\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\pt\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ru\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+C:\Users\asus\source\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.csproj.CopyComplete
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.csprojAssemblyReference.cache
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.Form1.resources
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.Form2.resources
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.Form3.resources
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.Form4.resources
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.Form5.resources
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.Form6.resources
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.Form7.resources
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.Form8.resources
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.Properties.Resources.resources
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.csproj.GenerateResource.cache
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\RdlCompile.cache
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\RdlCompile.compiled
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.csproj.CoreCompileInputs.cache
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.exe
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.pdb
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\SqlServerTypes\x64\msvcr120.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\SqlServerTypes\x64\SqlServerSpatial140.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\SqlServerTypes\x86\msvcr120.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\SqlServerTypes\x86\SqlServerSpatial140.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\GRIFINDOtoy.exe.config
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\GRIFINDOtoy.exe
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\GRIFINDOtoy.pdb
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\Microsoft.ReportViewer.Common.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\Microsoft.ReportViewer.DataVisualization.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\Microsoft.ReportViewer.Design.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\Microsoft.ReportViewer.ProcessingObjectModel.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\Microsoft.ReportViewer.WebDesign.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\Microsoft.ReportViewer.WebForms.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\Microsoft.SqlServer.Types.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\EnvDTE.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\Microsoft.VisualStudio.Shell.Interop.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\Microsoft.VisualStudio.Shell.Interop.8.0.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\stdole.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\Microsoft.VisualStudio.OLE.Interop.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\Microsoft.VisualStudio.TextManager.Interop.8.0.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\Microsoft.MSXML.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\de\Microsoft.ReportViewer.Common.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\es\Microsoft.ReportViewer.Common.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\fr\Microsoft.ReportViewer.Common.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\it\Microsoft.ReportViewer.Common.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ja\Microsoft.ReportViewer.Common.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ko\Microsoft.ReportViewer.Common.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\pt\Microsoft.ReportViewer.Common.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ru\Microsoft.ReportViewer.Common.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\zh-CHS\Microsoft.ReportViewer.Common.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\zh-CHT\Microsoft.ReportViewer.Common.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\de\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\es\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\fr\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\it\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ja\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ko\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\pt\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ru\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\zh-CHS\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\zh-CHT\Microsoft.ReportViewer.DataVisualization.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\de\Microsoft.ReportViewer.Design.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\es\Microsoft.ReportViewer.Design.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\fr\Microsoft.ReportViewer.Design.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\it\Microsoft.ReportViewer.Design.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ja\Microsoft.ReportViewer.Design.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ko\Microsoft.ReportViewer.Design.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\pt\Microsoft.ReportViewer.Design.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ru\Microsoft.ReportViewer.Design.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\zh-CHS\Microsoft.ReportViewer.Design.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\zh-CHT\Microsoft.ReportViewer.Design.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\de\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\es\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\fr\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\it\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ja\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ko\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\pt\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ru\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebDesign.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\de\Microsoft.ReportViewer.WebForms.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\es\Microsoft.ReportViewer.WebForms.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\fr\Microsoft.ReportViewer.WebForms.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\it\Microsoft.ReportViewer.WebForms.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ja\Microsoft.ReportViewer.WebForms.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ko\Microsoft.ReportViewer.WebForms.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\pt\Microsoft.ReportViewer.WebForms.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ru\Microsoft.ReportViewer.WebForms.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\zh-CHS\Microsoft.ReportViewer.WebForms.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\zh-CHT\Microsoft.ReportViewer.WebForms.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\de\Microsoft.ReportViewer.WinForms.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\es\Microsoft.ReportViewer.WinForms.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\fr\Microsoft.ReportViewer.WinForms.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\it\Microsoft.ReportViewer.WinForms.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ja\Microsoft.ReportViewer.WinForms.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ko\Microsoft.ReportViewer.WinForms.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\pt\Microsoft.ReportViewer.WinForms.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\ru\Microsoft.ReportViewer.WinForms.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\zh-CHS\Microsoft.ReportViewer.WinForms.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\bin\Debug\zh-CHT\Microsoft.ReportViewer.WinForms.resources.dll
+D:\New folder\repos\GRIFINDOtoy\GRIFINDOtoy\obj\Debug\GRIFINDOtoy.csproj.CopyComplete
